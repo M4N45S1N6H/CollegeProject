@@ -1,0 +1,14 @@
+touch .gitignore
+echo "venv/" >> .gitignore
+echo "__pycache__/" >> .gitignorevenv/
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+*.joblib
+*.DS_Store
+venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pkl
+*.joblib
+*.DS_Store
